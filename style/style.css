@@ -106,3 +106,6 @@ body {
 .card:hover{
   background-color: rgb(41, 102, 102);
 }
+.card-body:hover{
+  background-color: rgb(41, 100, 100);
+}
